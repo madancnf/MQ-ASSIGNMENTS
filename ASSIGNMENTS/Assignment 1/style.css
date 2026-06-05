@@ -1,0 +1,331 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.main-container {
+    height: 200vh;
+    background-color: white;
+
+
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 20px;
+}
+
+.left-nav-content {
+    display: flex;
+
+    gap: 20px;
+}
+
+.right-nav-content {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.flipkart-logo {
+    padding: 12px 20px;
+    background-color: #ffe51f;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.travel-logo {
+    padding: 12px 20px;
+    background-color: lightgrey;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.right-nav-content span {
+    color: blue;
+}
+
+.searchbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.searchbar-right-content {
+    width: 20vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: right;
+    flex-direction: right;
+
+
+}
+
+.searchbar-div {
+    width: 50vw;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #2ea1ff;
+    background-color: white;
+}
+
+.searchbar-div input {
+    width: 45vw;
+    height: 30px;
+
+    outline: none;
+    border: none;
+    padding: 4px 8px;
+
+    font-size: 15px;
+}
+
+.searchbar-div i {
+    font-size: 20px;
+    opacity: 0.6;
+}
+
+.fa-regular fa-circle-user {
+    font-size: 20px;
+}
+
+.main-navbar {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.navbar-items {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.cards {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+    gap: 50px;
+    
+}
+
+.cards img {
+    height:100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+
+.header {
+    position: fixed;
+    background-color: white;
+    width: 80%;
+}
+
+.footer {
+    background-color: #be3516;
+    color: white;
+    margin-top: 40px;
+    padding: 30px 20px 10px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-section h4 {
+    color: #878787;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footer-section p:hover {
+    text-decoration: underline;
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #454d5e;
+    margin: 20px 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 14px;
+    color: #cccccc;
+}
+.card-w{
+    padding: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+    
+    
+        gap: 50px;
+        margin: 200px 0px;
+        margin-bottom: 20px;
+
+}
+.card-w img{
+    height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 10px;
+
+}
+.container2{
+    width: 95%;
+        margin: auto;
+        background: linear-gradient(to bottom, #d84300, #ff6f3c);
+        padding: 15px;
+        border-radius: 20px;
+
+}
+.product-container{
+    display: flex;
+        gap: 15px;
+        background-color: #f5f5f5;
+        padding: 12px;
+        border-radius: 18px;
+    
+
+}
+.text{
+    display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+        margin-bottom: 15px;
+}
+.image-box {
+    width: 100%;
+    height: 260px;
+    background-color: #ececec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-box img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+.card {
+    width: 25%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 12px;
+}
+.container3 {
+    width: 95%;
+    margin: auto;
+    background: linear-gradient(to bottom, #d84300, #ff6f3c);
+    padding: 15px;
+    border-radius: 20px;
+
+}
+
+.product-container1 {
+    display: flex;
+    gap: 15px;
+    background-color: #f5f5f5;
+    padding: 12px;
+    border-radius: 18px;
+
+
+}
+
+.text2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.image-box1 {
+    width: 100%;
+    height: 260px;
+    background-color: #ececec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-box1 img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+
+.card3 {
+    width: 25%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 12px;
+}
+.cards2 {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+    gap: 50px;
+    
+}
+
+.cards2 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
